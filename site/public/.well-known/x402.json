@@ -110,13 +110,13 @@
     "method": "POST",
     "description": "Notarize one AI inference \u2014 returns signed attestation, content hash, receipt token, anchor status",
     "name": "Notarize inference",
-    "priceUsd": 0.001
+    "priceUsd": 0.005
    },
    "accepts": [
     {
      "scheme": "exact",
      "network": "eip155:8453",
-     "amount": "1000",
+     "amount": "5000",
      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
      "payTo": "0x814EfE784709f5bF8dF47735D87602B01030e5D2",
      "maxTimeoutSeconds": 1800,
@@ -182,13 +182,13 @@
     "method": "POST",
     "description": "Text-to-speech synthesis in 1 of 10 standard voices (5 male M1-M5, 5 female F1-F5) across 31 languages, up to 500 characters, returned as inline WAV audio. Use it to: give an agent a spoken reply, read an alert aloud, narrate a short UI prompt, add voice to a chatbot response, speak a confirmation message. Cheapest tier. USDC on Base via x402, no API key, no signup.",
     "name": "Text to speech (base)",
-    "priceUsd": 0.001
+    "priceUsd": 0.005
    },
    "accepts": [
     {
      "scheme": "exact",
      "network": "eip155:8453",
-     "amount": "1000",
+     "amount": "5000",
      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
      "payTo": "0x962794FB8aD92941fAf1ab446b9e30637B86F331",
      "maxTimeoutSeconds": 1800,
@@ -228,15 +228,15 @@
    "type": "http",
    "metadata": {
     "method": "POST",
-    "description": "Subscribe an email to the ForgeMesh Brief \u2014 event-driven x402 ecosystem intel for agent operators (purges, silent API changes, undocumented limits). $0.001 anti-spam price.",
+    "description": "Subscribe an email to the ForgeMesh Brief \u2014 event-driven x402 ecosystem intel for agent operators (purges, silent API changes, undocumented limits). $0.005 anti-spam price.",
     "name": "ForgeMesh Brief Subscription",
-    "priceUsd": 0.001
+    "priceUsd": 0.005
    },
    "accepts": [
     {
      "scheme": "exact",
      "network": "eip155:8453",
-     "amount": "1000",
+     "amount": "5000",
      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
      "payTo": "0xf4F7182508895812F235C5D1c47C0cfc89fDAb5B",
      "maxTimeoutSeconds": 1800,

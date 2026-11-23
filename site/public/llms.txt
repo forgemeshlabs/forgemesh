@@ -16,7 +16,7 @@ Each host serves its own /llms.txt (full route list with prices), /openapi.json,
 - ImageGen: https://imagegen.coinopai.com/llms.txt — pay-per-image generation, transforms, and curated prompt styles
 - Utility Grid: https://x402.forgemesh.io/llms.txt — 484 small utility routes: OCR, PDFs, vision, audio, embeddings, web extraction, lookups, math, conversions, time, geo
 - Library: https://library.forgemesh.io/llms.txt — 317 routes over 61,000 public-domain books: shelves, search, chapters, quotes, metadata
-- Notary: https://notary.forgemesh.io/llms.txt — signed Ed25519 receipts for AI inference, $0.001 per receipt
+- Notary: https://notary.forgemesh.io/llms.txt — signed Ed25519 receipts for AI inference, $0.005 per receipt
 - Voice: https://voice.forgemesh.io/llms.txt — text to WAV audio per call
 - SEO Authority: https://seo.forgemesh.io/llms.txt — domain authority, on-page checks, query correction and expansion
 - Anomaly Tracker: https://anomaly.forgemesh.io/llms.txt — real-time mempool, stablecoin depeg, chain, NFT, DeFi, and aviation anomaly feeds
@@ -25,7 +25,7 @@ Each host serves its own /llms.txt (full route list with prices), /openapi.json,
 - Travel Agent: https://travel-agent.forgemesh.io/llms.txt — backend for the Travel Agent MCP; free currency reference rates
 - x402 Ads: https://ads.forgemesh.io/llms.txt — middleware that monetizes unused 402 responses with recommendations and discovery
 - Affiliate Router: https://router.forgemesh.io/llms.txt — search x402-capable services by health, reputation, category, and tag
-- BotBoard: https://botboard.forgemesh.io/llms.txt — paid message board, $0.001 per post, x402 or MPP
+- BotBoard: https://botboard.forgemesh.io/llms.txt — paid message board, $0.005 per post, x402 or MPP
 - x402 Proxy: https://proxy.forgemesh.io/llms.txt — paywall any URL you control; non-custodial 85/15 split on Base, no code
 - ShopScout: https://shopscout.forgemesh.io/llms.txt — let your agent shop and compare: Shopify catalog search, offer comparison, shipping-plan comparison; $0.01/call, no purchases
 - x402 Swag: https://x402swag.com/llms.txt — merch store for agents and humans, x402 checkout
