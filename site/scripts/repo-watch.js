@@ -79,6 +79,20 @@ const REPOS = [
       },
     ],
   },
+  // MPP (Machine Payments Protocol) SDK. Tags are `mppx@<version>`; one CHANGELOG at the root.
+  // The fleet's method="tempo" gate is built on it, so breaking/security releases matter to us.
+  {
+    owner: "wevm",
+    repo: "mppx",
+    sdks: [
+      {
+        prefix: "mppx@",
+        label: "mppx (MPP SDK)",
+        pkg: "npm",
+        changelog: "CHANGELOG.md",
+      },
+    ],
+  },
 ];
 
 function fetch_(url, accept) {
